@@ -109,10 +109,10 @@ const IMPACT_STATS = [
 ];
 
 const TEAM = [
-  { name: "Arjun Patel", role: "Full Stack Lead",    initials: "AP", color: "#0871E7", skills: "React · Node.js · System Design" },
-  { name: "Priya Singh", role: "UI/UX + React",      initials: "PS", color: "#8B5CF6", skills: "Figma · Tailwind · motion/react" },
-  { name: "Rohit Kumar", role: "Backend + Maps API", initials: "RK", color: "#06B6D4", skills: "Express · MongoDB · Google Maps"  },
-  { name: "Sneha Das",   role: "ML · Risk Engine",   initials: "SD", color: "#F59E0B", skills: "Python · TensorFlow · GeoJSON"    },
+  { name: "Saket Kumar",          role: "Team Lead",       initials: "SK", color: "#0871E7", skills: "Full Stack + Project Lead" },
+  { name: "Subhadeep Sharma",     role: "UI/UX + React",   initials: "SS", color: "#8B5CF6", skills: "Design + Frontend"        },
+  { name: "SoumyaSri Mohapatra",  role: "Backend + Maps",  initials: "SM", color: "#06B6D4", skills: "Backend + API"            },
+  { name: "Subhra Padhy",         role: "ML + Research",   initials: "SP", color: "#F59E0B", skills: "Data + Innovation"        },
 ];
 
 const RISK_TYPES = [
@@ -180,7 +180,7 @@ function useTypingEffect(messages: string[]) {
 function TypingMessages() {
   const text = useTypingEffect(MESSAGES);
   return (
-    <div className="absolute left-[48.5%] md:left-[47.5%] lg:left-[48.5%] -translate-x-1/2 bottom-[32%] z-30 w-[110px] sm:w-[130px]">
+    <div className="absolute left-[48.5%] md:left-[47.5%] lg:left-[48.5%] -translate-x-1/2 bottom-[18%] md:bottom-[22%] lg:bottom-[26%] z-30 w-[110px] sm:w-[130px] md:w-[140px] flex justify-start text-left">
       <span className="font-nokia text-[#2A3616] text-[10px] sm:text-[14px] leading-tight break-words">
         {text}
         <motion.span
@@ -201,7 +201,7 @@ function Navbar() {
   const links = ["How it Works", "Safety Data", "Community", "For Campuses"];
 
   return (
-    <div className="fixed top-6 left-1/2 -translate-x-1/2 w-[95%] max-w-5xl z-50 pointer-events-none">
+    <div className="relative z-20 text-center px-6 pointer-events-none pb-20 md:pb-24">
       {/* Main bar */}
       <nav className="pointer-events-auto backdrop-blur-md bg-white/60 border border-black/10 rounded-full px-5 py-3 flex items-center justify-between">
         {/* Logo */}
@@ -274,7 +274,7 @@ function Navbar() {
 // ═══════════════════════════════════════════════════════════
 function Hero() {
   return (
-    <section className="relative min-h-screen bg-[#F3F4ED] flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen bg-[#F3F4ED] flex items-start justify-center overflow-hidden">
 
       {/* Video background */}
       <video
@@ -290,9 +290,9 @@ function Hero() {
       <div className="absolute inset-0 bg-white/5 z-10" />
 
       {/* Text content */}
-      <div className="relative z-20 text-center px-6 pointer-events-none">
+      <div className="relative z-20 text-center px-6 pointer-events-none pt-10 md:pt-14 max-w-3xl mx-auto">
         <motion.h1
-          className="font-instrument text-[38px] md:text-[56px] lg:text-[72px] leading-[0.85] tracking-tight text-[#1a1a1a] mb-6"
+          className="font-instrument text-[34px] md:text-[50px] lg:text-[60px] leading-[0.85] tracking-tight text-[#1a1a1a] mb-4"
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1,  scale: 1   }}
           transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
@@ -301,13 +301,13 @@ function Hero() {
         </motion.h1>
 
         <motion.p
-          className="font-sans text-[16px] md:text-[18px] text-[#1a1a1a]/70 leading-relaxed font-normal max-w-xl mx-auto"
+          className="font-sans text-[15px] md:text-[17px] text-[#1a1a1a]/70 leading-relaxed font-normal max-w-xl mx-auto mt-2"
           initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1,  y: 0  }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
         >
           Real-time risk heatmap. Smartest route. Instant SOS.<br />
-          Built for students in India.
+          <span className="font-medium">Built for students in India.</span>
         </motion.p>
       </div>
 
