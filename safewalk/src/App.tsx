@@ -180,7 +180,7 @@ function useTypingEffect(messages: string[]) {
 function TypingMessages() {
   const text = useTypingEffect(MESSAGES);
   return (
-    <div className="absolute left-[48.5%] md:left-[47.5%] lg:left-[48.5%] -translate-x-1/2 bottom-[18%] md:bottom-[22%] lg:bottom-[26%] z-30 w-[110px] sm:w-[130px] md:w-[140px] flex justify-start text-left">
+    <div className="absolute left-[48.5%] md:left-[47.5%] lg:left-[48.5%] -translate-x-1/2 bottom-[22%] sm:bottom-[20%] md:bottom-[22%] lg:bottom-[26%] z-30 w-[110px] sm:w-[130px] md:w-[140px] flex justify-start text-left">
       <span className="font-nokia text-[#2A3616] text-[10px] sm:text-[14px] leading-tight break-words">
         {text}
         <motion.span
