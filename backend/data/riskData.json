@@ -22,5 +22,29 @@
     "weight": 2,
     "type": "dark area",
     "timestamp": "2026-05-01T10:45:00.000Z"
+  },
+  {
+    "id": "demo_kiit_route_1",
+    "latitude": 20.2974,
+    "longitude": 85.8167,
+    "weight": 8,
+    "type": "crime",
+    "timestamp": "2026-05-02T10:00:00.000Z"
+  },
+  {
+    "id": "demo_kiit_route_2",
+    "latitude": 20.2858,
+    "longitude": 85.8118,
+    "weight": 6,
+    "type": "accident",
+    "timestamp": "2026-05-02T10:10:00.000Z"
+  },
+  {
+    "id": "demo_kiit_route_3",
+    "latitude": 20.3150,
+    "longitude": 85.8200,
+    "weight": 5,
+    "type": "dark area",
+    "timestamp": "2026-05-02T10:20:00.000Z"
   }
 ]
