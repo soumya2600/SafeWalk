@@ -1,0 +1,26 @@
+[
+  {
+    "id": "r1",
+    "latitude": 20.2705,
+    "longitude": 85.8335,
+    "weight": 4,
+    "type": "crime",
+    "timestamp": "2026-05-01T08:00:00.000Z"
+  },
+  {
+    "id": "r2",
+    "latitude": 20.2619,
+    "longitude": 85.8293,
+    "weight": 3,
+    "type": "accident",
+    "timestamp": "2026-05-01T09:30:00.000Z"
+  },
+  {
+    "id": "r3",
+    "latitude": 20.2581,
+    "longitude": 85.8407,
+    "weight": 2,
+    "type": "dark area",
+    "timestamp": "2026-05-01T10:45:00.000Z"
+  }
+]
