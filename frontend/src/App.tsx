@@ -17,6 +17,7 @@ L.Icon.Default.mergeOptions({
 
 const BACKEND_URLS = [
   import.meta.env.VITE_BACKEND_URL,
+  "https://safewalk-hackathon.onrender.com",
   "http://localhost:5000",
   "http://localhost:5001",
   "http://localhost:5002",
